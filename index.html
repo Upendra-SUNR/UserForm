@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+
+    <link rel="stylesheet" href="loginpage.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="Main-div">
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <div class="sidebar-inner">
+
+                <!-- Top -->
+                <div class="sidebar-top">
+
+                    <a href="#" class="sidebar-logo">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-person-fill" viewBox="0 0 16 16">
+
+                            <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+                <!-- Menu -->
+                <div class="sidebar-menu">
+
+                    <a href="#" class="nav-item">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-house-fill" viewBox="0 0 16 16">
+
+                                <path d="M8 3.293l6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293z" />
+
+                            </svg>
+
+                        </span>
+
+                        <span class="nav-text">Dashboard</span>
+
+                    </a>
+
+                    <a href="#" class="nav-item active">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-person-fill" viewBox="0 0 16 16">
+
+                                <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+
+                            </svg>
+
+                        </span>
+
+                        <span class="nav-text">Profile</span>
+
+                    </a>
+
+                    <a href="#" class="nav-item">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-gear-fill" viewBox="0 0 16 16">
+
+                                <path
+                                    d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.24-.68-2.69.77-2.01 2.01l.17.31a1.464 1.464 0 0 1-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.68 1.24.77 2.69 2.01 2.01l.31-.17a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.24.68 2.69-.77 2.01-2.01l-.17-.31a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.68-1.24-.77-2.69-2.01-2.01l-.31.17a1.464 1.464 0 0 1-2.105-.872z" />
+
+                            </svg>
+
+                        </span>
+
+                        <span class="nav-text">Settings</span>
+
+                    </a>
+
+                    <a href="#" class="nav-item">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-shield" viewBox="0 0 16 16">
+                                <path
+                                    d="M5.338 1.59a61 61 0 0 0-2.837.856.48.48 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.7 10.7 0 0 0 2.287 2.233c.346.244.652.42.893.533q.18.085.293.118a1 1 0 0 0 .101.025 1 1 0 0 0 .1-.025q.114-.034.294-.118c.24-.113.547-.29.893-.533a10.7 10.7 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.651-.213-1.75-.56-2.837-.855C9.552 1.29 8.531 1.067 8 1.067c-.53 0-1.552.223-2.662.524zM5.072.56C6.157.265 7.31 0 8 0s1.843.265 2.928.56c1.11.3 2.229.655 2.887.87a1.54 1.54 0 0 1 1.044 1.262c.596 4.477-.787 7.795-2.465 9.99a11.8 11.8 0 0 1-2.517 2.453 7 7 0 0 1-1.048.625c-.28.132-.581.24-.829.24s-.548-.108-.829-.24a7 7 0 0 1-1.048-.625 11.8 11.8 0 0 1-2.517-2.453C1.928 10.487.545 7.169 1.141 2.692A1.54 1.54 0 0 1 2.185 1.43 63 63 0 0 1 5.072.56" />
+                            </svg>
+
+                        </span>
+
+                        <span class="nav-text">Security</span>
+
+                    </a>
+
+
+                    <a href="#" class="nav-item">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-bell" viewBox="0 0 16 16">
+                                <path
+                                    d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6" />
+                            </svg>
+                        </span>
+
+                        <span class="nav-text">Notifications</span>
+
+                    </a>
+
+                    <a href="#" class="nav-item">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-patch-question" viewBox="0 0 16 16">
+                                <path
+                                    d="M8.05 9.6c.336 0 .504-.24.554-.627.04-.534.198-.815.847-1.26.673-.475 1.049-1.09 1.049-1.986 0-1.325-.92-2.227-2.262-2.227-1.02 0-1.792.492-2.1 1.29A1.7 1.7 0 0 0 6 5.48c0 .393.203.64.545.64.272 0 .455-.147.564-.51.158-.592.525-.915 1.074-.915.61 0 1.03.446 1.03 1.084 0 .563-.208.885-.822 1.325-.619.433-.926.914-.926 1.64v.111c0 .428.208.745.585.745" />
+                                <path
+                                    d="m10.273 2.513-.921-.944.715-.698.622.637.89-.011a2.89 2.89 0 0 1 2.924 2.924l-.01.89.636.622a2.89 2.89 0 0 1 0 4.134l-.637.622.011.89a2.89 2.89 0 0 1-2.924 2.924l-.89-.01-.622.636a2.89 2.89 0 0 1-4.134 0l-.622-.637-.89.011a2.89 2.89 0 0 1-2.924-2.924l.01-.89-.636-.622a2.89 2.89 0 0 1 0-4.134l.637-.622-.011-.89a2.89 2.89 0 0 1 2.924-2.924l.89.01.622-.636a2.89 2.89 0 0 1 4.134 0l-.715.698a1.89 1.89 0 0 0-2.704 0l-.92.944-1.32-.016a1.89 1.89 0 0 0-1.911 1.912l.016 1.318-.944.921a1.89 1.89 0 0 0 0 2.704l.944.92-.016 1.32a1.89 1.89 0 0 0 1.912 1.911l1.318-.016.921.944a1.89 1.89 0 0 0 2.704 0l.92-.944 1.32.016a1.89 1.89 0 0 0 1.911-1.912l-.016-1.318.944-.921a1.89 1.89 0 0 0 0-2.704l-.944-.92.016-1.32a1.89 1.89 0 0 0-1.912-1.911z" />
+                                <path d="M7.001 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0" />
+                            </svg>
+                        </span>
+
+                        <span class="nav-text">Help</span>
+
+                    </a>
+                </div>
+                <!-- <div class="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div> -->
+
+                <!-- Bottom -->
+                <div class="sidebar-bottom">
+
+                    <a href="#" class="nav-item logout">
+
+                        <span class="nav-icon">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-box-arrow-right" viewBox="0 0 16 16">
+
+                                <path fill-rule="evenodd"
+                                    d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z" />
+
+                                <path fill-rule="evenodd"
+                                    d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z" />
+
+                            </svg>
+
+                        </span>
+
+                        <span class="nav-text">Logout</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Content -->
+        <div class="content-area">
+
+            <div class="profile-wrapper">
+
+                <!-- Header -->
+                <div class="main-profile">
+
+                    <div class="right-profile">
+
+                        <div class="profile-left">
+
+                            <h1>My Profile</h1>
+
+                            <p>
+                                Update your personal details and manage your account information.
+                            </p>
+
+                        </div>
+
+                        <div class="btn-profile">
+
+                            <button class="profile-btn">
+                                View Profile
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Profile Card -->
+                <div class="profile-card">
+
+                    <!-- Left -->
+                    <div class="profile-image">
+
+                        <img id="profile-pic" src="./camara.jpg" alt="profile">
+
+                        <div class="upload-icon">
+                            <i class="fa-solid fa-camera"></i>
+                            <input type="file" id="file-upload" accept="image/*">
+                        </div>
+
+                        <p>
+                            Click the icon to <br>
+                            upload new image
+                        </p>
+
+                        <span>
+                            .JPG, PNG or GIF. Max size 2MB
+                        </span>
+
+                    </div>
+
+                    <!-- Right -->
+                    <div class="profile-form">
+
+                        <div class="input-group full">
+
+                            <label>Username</label>
+
+                            <div class="input-box">
+                                <i class="fa-regular fa-user"></i>
+
+                                <input type="text" placeholder="Enter Your Name" id="username">
+                            </div>
+
+                            <span class="error-message username-error">
+                                Characters only allowed
+                            </span>
+
+                        </div>
+
+                        <div class="row">
+
+                            <div class="input-group">
+
+                                <label>First Name</label>
+
+                                <div class="input-box">
+                                    <i class="fa-regular fa-user"></i>
+
+                                    <input type="text" placeholder="First Name" id="FirstName">
+                                </div>
+
+                                <span class="error-message firstname-error">
+                                    Characters only allowed
+                                </span>
+
+                            </div>
+
+                            <div class="input-group">
+
+                                <label>Last Name</label>
+
+                                <div class="input-box">
+                                    <i class="fa-regular fa-user"></i>
+
+                                    <input type="text" placeholder="Last name" id="LastName">
+                                </div>
+
+                                <span class="error-message lastname-error">
+                                    Characters only allowed
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="line">
+                    <div class="personal-infromation">
+                        <h1>personal information</h1>
+                        <hr>
+                    </div>
+                </div>
+                <div class="personal-data">
+
+                    <!-- Date -->
+                    <div class="date-input">
+
+                        <label>Birth Date</label>
+
+                        <div class="div-input">
+                            <input type="date" class="date-input2" id="birth-date">
+                        </div>
+
+                        <span class="date-error">
+                            Please fill this data
+                        </span>
+
+                    </div>
+
+                    <!-- Email -->
+                    <div class="Email-Data">
+
+                        <label>Email</label>
+
+                        <div class="div-input">
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input type="text" placeholder="Enter Email" id="email">
+                        </div>
+
+                        <span class="email-error">
+                            Invalid Mail-Id
+                        </span>
+
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="phone-Number">
+
+                        <label>Phone Number</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input type="tel" placeholder="Enter Number" id="phone" maxlength="10">
+
+                        </div>
+
+                        <span class="phone-error">
+                            Enter your mobile number
+                        </span>
+
+                    </div>
+
+                    <!-- Gender -->
+                    <div class="gender">
+
+                        <label>Gender</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            <select id="Select-Gender" class="gender1">
+
+                                <option value="">Select Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+
+                            </select>
+
+                        </div>
+
+                        <span class="gender-error">
+                            Select Gender
+                        </span>
+
+                    </div>
+
+                </div>
+                <div class="Address">
+                    <h1>Address information</h1>
+                    <hr>
+                </div>
+                <div class="adress-line">
+
+                    <div class="location">
+
+                        <label>Address Line1</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <input type="text" placeholder="Enter Location" id="address1">
+
+                        </div>
+
+                        <span class="address1-error">
+                            Enter your Address Line1
+                        </span>
+
+                    </div>
+
+                    <div class="location">
+
+                        <label>Address Line2</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <input type="text" placeholder="Enter Location" id="address2">
+
+                        </div>
+
+                        <span class="address2-error">
+                            Enter your Address Line2
+                        </span>
+
+                    </div>
+
+                </div>
+                <div class="location-city">
+
+                    <div class="location-add">
+
+                        <label>City</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-city"></i>
+
+                            <input type="text" placeholder="Enter city" id="city">
+
+                        </div>
+
+                        <span class="city-error">
+                            Please enter your city
+                        </span>
+
+                    </div>
+
+                    <div class="location-add">
+
+                        <label>State</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+
+                            <input type="text" placeholder="Enter State" id="state">
+
+                        </div>
+
+                        <span class="state-error">
+                            Please enter your state
+                        </span>
+
+                    </div>
+
+                    <div class="location-add">
+
+                        <label>Country</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-globe"></i>
+
+                            <input type="text" placeholder="Enter Country" id="country">
+
+                        </div>
+
+                        <span class="country-error">
+                            Please enter your country
+                        </span>
+
+                    </div>
+
+                    <div class="location-add">
+
+                        <label>Pin Code</label>
+
+                        <div class="div-input">
+
+                            <i class="fa-solid fa-globe"></i>
+
+                            <input type="number" placeholder="Enter pin" id="pincode" maxlength="6">
+
+                        </div>
+                        <span class="pincode-error">
+                            Please enter your six digits pin code
+                        </span>
+
+                    </div>
+
+                </div>
+                <div class="footter-end">
+                    <div class="Cancel-btn">
+                        <button type="button" id="cancelBtn" class="cancel-btn">
+                            Cancel
+                        </button>
+                    </div>
+                    <!-- <div class="Save-Changes">
+                        <span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-floppy" viewBox="0 0 16 16">
+                                <path d="M11 2H9v3h2z" />
+                                <path
+                                    d="M1.5 0h11.586a1.5 1.5 0 0 1 1.06.44l1.415 1.414A1.5 1.5 0 0 1 16 2.914V14.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 14.5v-13A1.5 1.5 0 0 1 1.5 0M1 1.5v13a.5.5 0 0 0 .5.5H2v-4.5A1.5 1.5 0 0 1 3.5 9h9a1.5 1.5 0 0 1 1.5 1.5V15h.5a.5.5 0 0 0 .5-.5V2.914a.5.5 0 0 0-.146-.353l-1.415-1.415A.5.5 0 0 0 13.086 1H13v4.5A1.5 1.5 0 0 1 11.5 7h-7A1.5 1.5 0 0 1 3 5.5V1H1.5a.5.5 0 0 0-.5.5m3 4a.5.5 0 0 0 .5.5h7a.5.5 0 0 0 .5-.5V1H4zM3 15h10v-4.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5z" />
+                            </svg>
+                        </span>
+                         <button id="updateBtn">update</button> -->
+                    <!-- <button id="updateBtn">Update</button>
+                    </div>  -->
+                    <div class="Save-Changes">
+                        <button type="button" id="saveBtn" class="Save-data-btn">Save Data</button>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- update form -->
+    <!-- UPDATE FORM CONTAINER -->
+    <div class="update-overlay" id="updateOverlay">
+
+        <div class="update-container">
+
+            <!-- Header -->
+            <div class="update-header">
+
+                <div class="update-title">
+                    <h1>Update Profile</h1>
+                    <p>Edit your personal details below</p>
+                </div>
+
+                <!-- <button class="close-btn" onclick="closeUpdateForm()">✕</button> -->
+
+            </div>
+
+            <!-- FORM START -->
+            <div class="update-form">
+                <div class="update-profile-image">
+
+                       <img id="update-profile-preview" src="./camara.jpg" />
+
+                    <div class="update-upload-icon">
+                        <i class="fa-solid fa-camera"></i>
+
+                        <!-- <input type="file" id="update-file-upload" accept="image/*"> -->
+                        <input type="file" id="update-file-upload" accept="image/*">
+                        <!-- <img id="update-profile-preview" src="./camara.jpg" /> -->
+                    </div>
+
+                    <p>
+                        Click the icon to <br>
+                        upload new image
+                    </p>
+
+                    <span>
+                        .JPG, PNG or GIF. Max size 2MB
+                    </span>
+
+                </div>
+
+                <!-- Username -->
+                <div class="field-box">
+                    <label>Username</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="update-username" placeholder="Enter Username">
+                    </div>
+                    <span class="update-username-error  error-message">
+                        Enter Your Name
+                    </span>
+                </div>
+
+                <!-- First + Last -->
+                <div class="row-box">
+
+                    <div class="field-box">
+                        <label>First Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="update-firstname" placeholder="First Name">
+                        </div>
+                        <span class="update-firstname-error  error-message">
+                            Enter Your First Name
+                        </span>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Last Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="update-lastname" placeholder="Last Name">
+                        </div>
+                        <span class="update-lastname-error  error-message">
+                            Enter Your Last Name
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- Personal Info Title -->
+                <div class="section-title">
+                    <h2>Personal Information</h2>
+                    <hr>
+                </div>
+
+                <!-- GRID 3 -->
+                <div class="grid-3">
+
+                    <div class="field-box">
+                        <label>Birth Date</label>
+                        <div class="input-wrapper">
+                            <input type="date" id="update-birthdate">
+                        </div>
+                        <span class="update-birthdate-error error-message">
+                            Please fill birth date
+                        </span>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Email</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="update-email" placeholder="Enter Email">
+                        </div>
+                        <span class="update-email-error  error-message">
+                            Only @gmail.com emails are allowed
+                        </span>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Phone</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="update-phone" placeholder="Enter Phone">
+                        </div>
+                        <span class="update-phone-error error-message">
+                            Enter your mobile number
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- Gender -->
+                <div class="field-box">
+                    <label>Gender</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user"></i>
+                        <select id="update-gender">
+                            <option>Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <span class="update-gender-error  error-message">
+                        Select Gender
+                    </span>
+
+                </div>
+
+                <!-- Address Title -->
+                <div class="section-title">
+                    <h2>Address Information</h2>
+                    <hr>
+                </div>
+
+                <!-- GRID 2 -->
+                <div class="grid-2">
+
+                    <div class="field-box">
+                        <label>Address Line 1</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <input type="text" id="update-address1" placeholder="Address 1">
+                        </div>
+                        <span class="update-address1-error  error-message">
+                            Enter your Address Line 1
+                        </span>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Address Line 2</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <input type="text" id="update-address2" placeholder="Address 2">
+                        </div>
+                        <span class="update-address2-error  error-message">
+                            Enter your Address Line 2
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- GRID 4 -->
+                <div class="grid-4">
+
+                    <div class="field-box">
+                        <label>City</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-city"></i>
+                            <input type="text" id="update-city" placeholder="City">
+                        </div>
+                        <span class="update-city-error  error-message">
+                            Please enter your city
+                        </span>
+
+                    </div>
+
+                    <div class="field-box">
+                        <label>State</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <input type="text" id="update-state" placeholder="State">
+                        </div>
+                        <span class="update-state-error  error-message">
+                            Please enter your state
+                        </span>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Country</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-globe"></i>
+                            <input type="text" id="update-country" placeholder="Country">
+                        </div>
+                        <span class="update-country-error  error-message">
+                            Please enter your country
+                        </span>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Pin Code</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-globe"></i>
+                            <input type="number" id="update-pincode" placeholder="Pincode">
+                        </div>
+                        <span class="update-pincode-error  error-message">
+                            Please enter your pin code
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- ACTION BUTTONS -->
+                <div class="action-buttons">
+
+                    <button type="button" class="cancel-btn" onclick="closeUpdateForm()">
+                        Cancel
+                    </button>
+                    <!-- 
+                <button type="button" class="save-btn" id="saveUpdateBtn"  onclick="openUpdateForm1()">
+                    Save Changes
+                </button> -->
+                    <button type="button" class="save-btn" id="saveUpdateBtn">Save changes</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="successBox-10"></div>
+    <!-- ================================================================================================ -->
+    <div class="show-overlay" id="showOverlay">
+
+        <div class="show-container">
+
+            <!-- Header -->
+            <div class="show-header">
+
+                <!-- LEFT SIDE -->
+                <div class="show-title">
+                    <h1>User Details</h1>
+                    <p>View personal details below</p>
+                </div>
+
+                <!-- RIGHT SIDE IMAGE -->
+                <div class="show-profile-image">
+                    <div class="show-initials" id="show-initials">
+                        US
+                    </div>
+                    <img id="show-profile-pic" src="./upendra.jpeg" alt="profile">
+
+                    <div class="show-image-text">
+                        <h3>User Profile</h3>
+                        <span>Uploaded image</span>
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- SHOW PROFILE IMAGE -->
+
+            <!-- FORM START -->
+            <div class="show-form">
+
+                <!-- Username -->
+                <div class="show-field-box">
+                    <label>Username</label>
+
+                    <div class="show-input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+
+                        <input type="text" id="show-username" placeholder="Enter Username" readonly>
+                    </div>
+                </div>
+
+                <!-- First + Last -->
+                <div class="show-row-box">
+
+                    <div class="show-field-box">
+                        <label>First Name</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+
+                            <input type="text" id="show-firstname" placeholder="First Name" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>Last Name</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-regular fa-user"></i>
+
+                            <input type="text" id="show-lastname" placeholder="Last Name" readonly>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Personal Info -->
+                <div class="show-section-title">
+                    <h2>Personal Information</h2>
+                    <hr>
+                </div>
+
+                <!-- GRID 3 -->
+                <div class="show-grid-3">
+
+                    <div class="show-field-box">
+                        <label>Birth Date</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-calendar"></i>
+
+                            <input type="date" id="show-birthdate" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>Email</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input type="email" id="show-email" placeholder="Enter Email" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>Phone</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input type="tel" id="show-phone" placeholder="Enter Phone" readonly>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Gender -->
+                <div class="show-field-box">
+                    <label>Gender</label>
+
+                    <div class="show-input-wrapper">
+                        <i class="fa-solid fa-user"></i>
+
+                        <input type="text" id="show-gender" readonly>
+
+                    </div>
+                </div>
+
+                <!-- Address Title -->
+                <div class="show-section-title">
+                    <h2>Address Information</h2>
+                    <hr>
+                </div>
+
+                <!-- GRID 2 -->
+                <div class="show-grid-2">
+
+                    <div class="show-field-box">
+                        <label>Address Line 1</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <input type="text" id="show-address1" placeholder="Address 1" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>Address Line 2</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <input type="text" id="show-address2" placeholder="Address 2" readonly>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- GRID 4 -->
+                <div class="show-grid-4">
+
+                    <div class="show-field-box">
+                        <label>City</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-city"></i>
+
+                            <input type="text" id="show-city" placeholder="City" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>State</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-map-location-dot"></i>
+
+                            <input type="text" id="show-state" placeholder="State" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>Country</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-globe"></i>
+
+                            <input type="text" id="show-country" placeholder="Country" readonly>
+                        </div>
+                    </div>
+
+                    <div class="show-field-box">
+                        <label>Pin Code</label>
+
+                        <div class="show-input-wrapper">
+                            <i class="fa-solid fa-globe"></i>
+
+                            <input type="number" id="show-pincode" placeholder="Pincode" readonly>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="show-update-form">
+                    <button class="close-btn" onclick="closeShowForm11()">Go Back</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================================================================== -->
+
+
+    <div class="delete-overlay" id="deleteOverlay">
+
+        <div class="delete-box">
+
+            <h2>Delete User</h2>
+
+            <p>Are you sure you want to delete this user?</p>
+
+            <div class="delete-actions">
+
+                <button class="cancel-delete-btn" onclick="closeDeletePopup()">
+                    Cancel
+                </button>
+
+                <button class="confirm-delete-btn" onclick="confirmDelete()">
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- <div class="Save-Data">
+        <button type="button" id="saveBtn" class="Save-data-btn">Save Data</button>
+    </div> -->
+
+    <div id="message-box2"></div>
+
+    <div id="message-box1"></div>
+    <div id="success-box5"></div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th onclick="sortTableByUsername()">
+                        <span class="th-content"> Username
+                            <span class="th-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                    fill="currentColor" class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg></span>
+                        </span>
+                    </th>
+                    <th onclick="sortTableByUsername()">
+                        <span class="th-content">First Name
+                            <span class="th-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg>
+                            </span>
+                        </span>
+                    </th>
+                    <th onclick="sortTableByUsername()">
+                        <span class="th-content"> Last Name
+
+                            <span class="th-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg>
+                            </span>
+                        </span>
+                    </th>
+                    <th onclick="sortBirthDate()">
+                        <span class="th-content">Birth Date
+                            <span class="th-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg>
+                            </span>
+                        </span>
+                    </th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th onclick="sortTableByUsername()">
+                        <span class="th-content">Gender
+                            <span class="th-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg>
+                            </span>
+                        </span>
+                    </th>
+                    <th>Address Line 1</th>
+                    <th>Address Line 2</th>
+                    <th onclick="sortTableByUsername()">
+                        <span class="th-content">City
+                            <span class="th-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg>
+                            </span>
+                        </span>
+                    </th>
+                    <th onclick="sortTableByUsername()">
+                        <span class="th-content">State
+                            <span class="th-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-down-up" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M11.5 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L11 2.707V14.5a.5.5 0 0 0 .5.5m-7-14a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L4 13.293V1.5a.5.5 0 0 1 .5-.5" />
+                                </svg>
+                            </span>
+                        </span>
+                    </th>
+                    <th>Country
+
+                    </th>
+                    <th>Pincode</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+
+            <tbody id="tableBody"></tbody>
+
+        </table>
+    </div>
+    <div class="success-message" id="successMessage">
+        Updated Successfully
+    </div>
+    <!-- <button type="button" id="cancelBtn" class="cancel-btn">
+        Cancel
+    </button> -->
+    <script src="loginpage.js"></script>
+</body>
+
+</html>
